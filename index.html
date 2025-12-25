@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>PT AZZUHRA CYBERNET NUSANTARA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background: #0b3c5d;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    section {
+      padding: 25px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #0b3c5d;
+      margin-bottom: 10px;
+    }
+    .paket {
+      background: #fff;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      margin-bottom: 12px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .btn {
+      background: #25d366;
+      color: #fff;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>PT AZZUHRA CYBERNET NUSANTARA</h1>
+  <p>Internet Cepat • Stabil • Terpercaya</p>
+  <a class="btn" href="https://wa.me/6285117171675" target="_blank">
+    Hubungi WhatsApp
+  </a>
+</header>
+
+<section>
+  <h2>Tentang Kami</h2>
+  <p>
+    PT AZZUHRA CYBERNET NUSANTARA adalah penyedia layanan internet
+    untuk rumah dan bisnis dengan koneksi stabil, harga terjangkau,
+    dan dukungan teknis profesional.
+  </p>
+</section>
+
+<section>
+  <h2>Paket Internet</h2>
+
+  <div class="paket">
+    <h3>Silver</h3>
+    <p>Kecepatan hingga <strong>10 Mbps</strong></p>
+    <p>Unlimited</p>
+    <p><strong>Rp170.000 / bulan</strong></p>
+  </div>
+
+  <div class="paket">
+    <h3>Gold</h3>
+    <p>Kecepatan hingga <strong>20 Mbps</strong></p>
+    <p>Unlimited</p>
+    <p><strong>Rp280.000 / bulan</strong></p>
+  </div>
+
+  <div class="paket">
+    <h3>Platinum</h3>
+    <p>Kecepatan hingga <strong>35 Mbps</strong></p>
+    <p>Unlimited</p>
+    <p><strong>Rp350.000 / bulan</strong></p>
+  </div>
+</section>
+
+<section>
+  <h2>Form Pendaftaran Internet</h2>
+
+  <form onsubmit="kirimWA(); return false;">
+    <label>Nama Lengkap</label>
+    <input type="text" id="nama" required>
+
+    <label>Alamat Pemasangan</label>
+    <textarea id="alamat" required></textarea>
+
+    <label>No. WhatsApp</label>
+    <input type="text" id="wa" required>
+
+    <label>Pilih Paket</label>
+    <select id="paket" required>
+      <option value="Silver 10 Mbps - Rp170.000">Silver 10 Mbps</option>
+      <option value="Gold 20 Mbps - Rp280.000">Gold 20 Mbps</option>
+      <option value="Platinum 35 Mbps - Rp350.000">Platinum 35 Mbps</option>
+    </select>
+
+    <button class="btn" type="submit">Kirim Pendaftaran</button>
+  </form>
+</section>
+
+<section>
+  <h2>Cek Tagihan Pelanggan</h2>
+  <p>Masukkan ID Pelanggan atau Nama</p>
+
+  <form onsubmit="cekTagihan(); return false;">
+    <input type="text" id="idpel" required>
+    <button class="btn" type="submit">Cek Tagihan</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 PT AZZUHRA CYBERNET NUSANTARA</p>
+</footer>
+
+<script>
+function kirimWA() {
+  var nama = document.getElementById("nama").value;
+  var alamat = document.getElementById("alamat").value;
+  var wa = document.getElementById("wa").value;
+  var paket = document.getElementById("paket").value;
+
+  var pesan =
+    "Pendaftaran Internet%0A" +
+    "PT AZZUHRA CYBERNET NUSANTARA%0A%0A" +
+    "Nama: " + nama + "%0A" +
+    "Alamat: " + alamat + "%0A" +
+    "No WA: " + wa + "%0A" +
+    "Paket: " + paket;
+
+  window.open("https://wa.me/6285117171675?text=" + pesan, "_blank");
+}
+
+function cekTagihan() {
+  var idpel = document.getElementById("idpel").value;
+
+  var pesan =
+    "Cek Tagihan Internet%0A" +
+    "PT AZZUHRA CYBERNET NUSANTARA%0A%0A" +
+    "ID / Nama Pelanggan: " + idpel;
+
+  window.open("https://wa.me/6285117171675?text=" + pesan, "_blank");
+}
+</script>
+
+</body>
+</html>
